@@ -1,6 +1,0 @@
----
-updateGraph: semver-mode
-addReviewers: true
-reviewers:
-  - mamy-CS
-  - trent-s

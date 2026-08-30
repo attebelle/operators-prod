@@ -1,5 +1,0 @@
----
-catalog_templates:
-  - template_name: basic-template.yaml
-    channels: [fast-3]
-    replaces: opendatahub-operator.v3.0.0

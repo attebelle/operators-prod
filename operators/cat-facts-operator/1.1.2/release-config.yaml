@@ -1,5 +1,0 @@
----
-catalog_templates:
-  - template_name: basic.yaml
-    channels: [stable]
-    replaces: cat-facts-operator.v1.1.1

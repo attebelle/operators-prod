@@ -1,8 +1,0 @@
----
-updateGraph: semver-mode
-addReviewers: true
-reviewers:
-  - dave-tucker
-  - frobware
-  - Billy99
-  - anfredette

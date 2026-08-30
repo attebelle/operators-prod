@@ -1,6 +1,0 @@
----
-updateGraph: semver-mode
-reviewers:
-  - loganmc10
-  - danielchg
-  - mkochanowski
